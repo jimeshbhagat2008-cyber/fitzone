@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitZone Gym</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<div class="logo">FITZONE GYM</div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#plans">Plans</a></li>
+<li><a href="#trainers">Trainers</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="home" class="hero">
+<h1>Transform Your Body</h1>
+<p>Join FitZone Gym Today</p>
+<button>Join Now</button>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>
+FitZone Gym is a modern fitness center with advanced equipment,
+professional trainers and personalized fitness programs.
+</p>
+</section>
+
+<section id="plans">
+<h2>Membership Plans</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Basic</h3>
+<h1>₹999</h1>
+<p>1 Month Membership</p>
+</div>
+
+<div class="card">
+<h3>Standard</h3>
+<h1>₹1999</h1>
+<p>3 Month Membership</p>
+</div>
+
+<div class="card">
+<h3>Premium</h3>
+<h1>₹4999</h1>
+<p>12 Month Membership</p>
+</div>
+
+</div>
+</section>
+
+<section id="trainers">
+<h2>Our Trainers</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Rahul Sharma</h3>
+<p>Fitness Coach</p>
+</div>
+
+<div class="card">
+<h3>Amit Patel</h3>
+<p>Bodybuilding Coach</p>
+</div>
+
+<div class="card">
+<h3>Priya Singh</h3>
+<p>Yoga Trainer</p>
+</div>
+
+</div>
+</section>
+
+<section id="bmi">
+<h2>BMI Calculator</h2>
+
+<input type="number" id="weight" placeholder="Weight (kg)">
+<input type="number" id="height" placeholder="Height (cm)">
+
+<button onclick="calculateBMI()">Calculate BMI</button>
+
+<h3 id="result"></h3>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<form onsubmit="sendMessage(); return false;">
+
+<input type="text" placeholder="Name" required>
+
+<input type="email" placeholder="Email" required>
+
+<textarea placeholder="Message"></textarea>
+
+<button type="submit">Send</button>
+
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 FitZone Gym</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
